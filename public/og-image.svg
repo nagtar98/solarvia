@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E5F5EC"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#0F2E27"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="36" fill="url(#background)"/>
+  <circle cx="1000" cy="145" r="64" fill="#FEF3C7"/>
+  <circle cx="1000" cy="145" r="36" fill="#F59E0B"/>
+  <rect x="76" y="72" width="58" height="58" rx="16" fill="#059669"/>
+  <path d="M105 85v32M89 101h32M94 90l22 22m0-22-22 22" stroke="#FEF3C7" stroke-width="5" stroke-linecap="round"/>
+  <text x="154" y="115" fill="#0F172A" font-family="Arial,sans-serif" font-size="38" font-weight="700">SolarVía</text>
+  <text x="76" y="270" fill="#0F172A" font-family="Arial,sans-serif" font-size="68" font-weight="700">Pásate a la energía solar</text>
+  <text x="80" y="330" fill="#475569" font-family="Arial,sans-serif" font-size="29">Ahorra en tu factura. Gana energía para el futuro.</text>
+  <path d="m740 460 180-148 192 148v96H740v-96Z" fill="#fff" stroke="#CBD5E1" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m712 460 205-174 218 174" stroke="#64748B" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m812 379 107-87 105 85-108 86-104-84Z" fill="url(#panel)" stroke="#fff" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m864 337 106 86m-53-129-4 172m-83-129 215-3" stroke="#86EFAC" stroke-width="5" opacity=".8"/>
+  <rect x="811" y="450" width="54" height="106" rx="8" fill="#94A3B8"/>
+  <rect x="1023" y="462" width="62" height="52" rx="6" fill="#BAE6FD" stroke="#CBD5E1" stroke-width="8"/>
+  <rect x="76" y="420" width="285" height="92" rx="20" fill="#fff"/>
+  <circle cx="121" cy="466" r="22" fill="#D1FAE5"/>
+  <path d="m111 466 7 7 14-16" stroke="#059669" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="158" y="460" fill="#64748B" font-family="Arial,sans-serif" font-size="18">Ahorro potencial</text>
+  <text x="158" y="490" fill="#047857" font-family="Arial,sans-serif" font-size="24" font-weight="700">Hasta un 70%</text>
+</svg>
